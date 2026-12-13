@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "402panel": {
+      "type": "http",
+      "url": "https://mcp.402panel.com/mcp"
+    }
+  }
+}
