@@ -35,6 +35,7 @@ The free tools work in any MCP client. Configs for common clients are in [`clien
 | VS Code | [`vscode.mcp.json`](clients/vscode.mcp.json) into `.vscode/mcp.json` |
 | Windsurf | [`windsurf.mcp_config.json`](clients/windsurf.mcp_config.json) into `~/.codeium/windsurf/mcp_config.json` |
 | Cline | [`cline.mcp_settings.json`](clients/cline.mcp_settings.json) |
+| Kiro | [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=402panel&config=%7B%22url%22%3A%22https%3A//mcp.402panel.com/mcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D) |
 
 ## Paying
 
@@ -82,3 +83,9 @@ The same flow runs over plain HTTP with x402 at `https://api.402panel.com/x402/*
 ## License
 
 MIT
+
+## Support and privacy
+
+- Support: service@402panel.com
+- Terms: https://402panel.com/terms/
+- Privacy policy: https://402panel.com/privacy/
