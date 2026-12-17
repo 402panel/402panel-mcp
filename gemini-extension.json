@@ -1,0 +1,10 @@
+{
+  "name": "402panel",
+  "version": "1.0.0",
+  "description": "Social media services for AI agents, paid per order in USDC on Base with x402.",
+  "mcpServers": {
+    "402panel": {
+      "httpUrl": "https://mcp.402panel.com/mcp"
+    }
+  }
+}
