@@ -1,5 +1,7 @@
 # 402panel MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-402panel-402panel-mcp-ef696aa8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-402panel-402panel-mcp-ef696aa8)
+
 Social media growth services (followers, likes, views, subscribers and more) for AI agents, paid per order in
 **USDC on Base** with [x402](https://x402.org). No account, no API key: the wallet that pays is the identity.
 
